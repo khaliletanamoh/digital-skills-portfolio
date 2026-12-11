@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khalil Etana - Digital Skills Portfolio">
+  <title>Khalil Etana | Digital Skills</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+
+  <style>
+    :root {
+      --pico-background-color: #090d19;
+      --pico-color: #edf0ff;
+      --pico-primary: #929eff;
+      --pico-card-background-color: #141d31;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: radial-gradient(ellipse at top right, #30265c, #090d19 55%);
+      color: #edf0ff;
+    }
+
+    nav {
+      background: #090d19ee;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+    }
+
+    nav strong { font-size: 1.2rem; }
+    nav strong span, .gradient { color: #929eff; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 3rem;
+      padding: 5rem 0;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5rem);
+      letter-spacing: -3px;
+      line-height: 1;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .muted { color: #aeb7ce; line-height: 1.8; }
+
+    section { padding: 3rem 0; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    article {
+      background: #141d31;
+      border: 1px solid #ffffff18;
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+
+    article p { color: #aeb7ce; }
+
+    .project img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .contact {
+      background: #171f38;
+      border: 1px solid #929eff50;
+      border-radius: 18px;
+      padding: 2rem;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 1.5rem;
+    }
+
+    .socials a {
+      border: 1px solid #929eff55;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #dce1ff;
+    }
+
+    .socials a:hover {
+      background: #929eff25;
+    }
+
+    footer {
+      padding: 2rem 0;
+      border-top: 1px solid #ffffff20;
+    }
+
+    @media(max-width: 750px) {
+      .hero { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+      .hero img { height: 280px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="container-fluid">
+  <ul>
+    <li><strong>Khalil <span>Etana.</span></strong></li>
+  </ul>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact" role="button">Contact</a></li>
+  </ul>
+</nav>
+
+<main class="container">
+
+  <div class="grid">
+
+    <section class="hero">
+      <div>
+        <p class="gradient">DIGITAL SKILLS & CREATIVE TECHNOLOGY</p>
+        <h1>Ideas into <span class="gradient">digital impact.</span></h1>
+        <p class="muted">
+          Hello! I'm Khalil Etana. I am passionate about digital
+          technology, creativity, innovation and continuous learning.
+          Welcome to my digital portfolio.
+        </p>
+        <a href="#projects" role="button">Explore My Work</a>
+        <a href="#contact" role="button" class="secondary">Contact Me</a>
+      </div>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
+          alt="Modern digital workspace">
+      </figure>
+    </section>
+
+    <section id="about">
+      <hgroup>
+        <h2>About <span class="gradient">Me</span></h2>
+        <h3>Creativity, technology and innovation.</h3>
+      </hgroup>
+      <p class="muted">
+        I am Khalil Etana, a digital skills enthusiast interested
+        in technology and creative solutions. I enjoy learning
+        new digital tools, developing practical skills and
+        exploring opportunities in the digital world.
+      </p>
+      <p class="muted">
+        My goal is to use technology and creativity to build
+        meaningful digital experiences and contribute to
+        a connected digital future.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Digital <span class="gradient">Skills</span></h2>
+      <div class="cards">
+        <article>
+          <h3> Graphic Design</h3>
+          <p>Visual communication, creative designs and branding.</p>
+        </article>
+        <article>
+          <h3> Web Design</h3>
+          <p>Website creation, responsive layouts and user experiences.</p>
+        </article>
+        <article>
+          <h3> Digital Marketing</h3>
+          <p>Social media, online presence and digital promotion.</p>
+        </article>
+        <article>
+          <h3> Content Creation</h3>
+          <p>Digital storytelling and creative content development.</p>
+        </article>
+        <article>
+          <h3> Digital Tools</h3>
+          <p>Productivity, collaboration and modern technology tools.</p>
+        </article>
+        <article>
+          <h3> Problem Solving</h3>
+          <p>Research, creativity and continuous learning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My <span class="gradient">Projects</span></h2>
+      <p class="muted">A selection of project concepts and areas of work.</p>
+
+      <div class="cards">
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=900&q=85" alt="Website design">
+          <h3>Website Development</h3>
+          <p>Modern and responsive website concepts.</p>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=85" alt="Graphic design">
+          <h3>Graphic Design</h3>
+          <p>Creative visual communication and branding.</p>
+        </article>
+
+        <article class="project">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" alt="Digital collaboration">
+          <h3>Digital Content</h3>
+          <p>Digital communication and content concepts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What I <span class="gradient">Offer</span></h2>
+      <div class="cards">
+        <article>
+          <h3>Digital Solutions</h3>
+          <p>Creative support for digital projects and online presence.</p>
+        </article>
+        <article>
+          <h3>Creative Design</h3>
+          <p>Visual concepts and engaging digital content.</p>
+        </article>
+        <article>
+          <h3>Web Experiences</h3>
+          <p>Simple, responsive and accessible web experiences.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <hgroup>
+          <h2>Let's <span class="gradient">Connect!</span></h2>
+          <h3>Have a project or an opportunity?</h3>
+        </hgroup>
+
+        <p class="muted">
+          I would love to connect, collaborate and explore
+          new opportunities with you.
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:informe@khaliletanamoh.com">
+            informe@khaliletanamoh.com
+          </a>
+        </p>
+
+        <p>
+          <strong>WhatsApp:</strong>
+          <a href="https://wa.me/251917077240">
+            +251 917 077 240
+          </a>
+        </p>
+
+        <h3>Find me online</h3>
+
+        <div class="socials">
+          <a href="https://facebook.com/khaliletanamoh" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com/khaliletanamoh" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://github.com/khaliletanamoh" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://x.com/khaliletanamoh" target="_blank" rel="noopener">X</a>
+          <a href="https://wa.me/251917077240" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section aria-label="Subscribe example">
+    <div class="container">
+      <article>
+        <hgroup>
+          <h2>Stay Connected</h2>
+          <h3>Let's keep in touch.</h3>
+        </hgroup>
+        <p>Send me an email to discuss opportunities and collaboration.</p>
+        <a href="mailto:informe@khaliletanamoh.com" role="button">Send an Email</a>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="container">
+  <small>
+    © 2026 Khalil Etana. All rights reserved.
+    • <a href="#about">About</a>
+    • <a href="#contact">Contact</a>
+  </small>
+</footer>
+
+</body>
+</html>
